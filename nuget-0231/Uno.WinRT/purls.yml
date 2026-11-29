@@ -670,5 +670,6 @@
 - pkg:nuget/Uno.WinRT@7.1.0-dev.599
 - pkg:nuget/Uno.WinRT@7.1.0-dev.635
 - pkg:nuget/Uno.WinRT@7.1.0-dev.645
+- pkg:nuget/Uno.WinRT@7.1.0-dev.653
 - pkg:nuget/Uno.WinRT@7.1.0-dev.75
 - pkg:nuget/Uno.WinRT@7.1.0-dev.77
