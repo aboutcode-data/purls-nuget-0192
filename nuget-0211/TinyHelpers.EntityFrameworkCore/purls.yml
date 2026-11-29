@@ -59,3 +59,4 @@
 - pkg:nuget/TinyHelpers.EntityFrameworkCore@3.0.71
 - pkg:nuget/TinyHelpers.EntityFrameworkCore@3.0.78
 - pkg:nuget/TinyHelpers.EntityFrameworkCore@3.0.8
+- pkg:nuget/TinyHelpers.EntityFrameworkCore@3.0.80
