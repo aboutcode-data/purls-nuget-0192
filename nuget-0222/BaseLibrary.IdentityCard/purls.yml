@@ -38,3 +38,4 @@
 - pkg:nuget/BaseLibrary.IdentityCard@24.12.26.1
 - pkg:nuget/BaseLibrary.IdentityCard@24.8.19.1
 - pkg:nuget/BaseLibrary.IdentityCard@25.4.2.1
+- pkg:nuget/BaseLibrary.IdentityCard@26.11.29.1
