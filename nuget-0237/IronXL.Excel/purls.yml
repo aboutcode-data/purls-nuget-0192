@@ -58,5 +58,6 @@
 - pkg:nuget/IronXL.Excel@2025.7.15
 - pkg:nuget/IronXL.Excel@2025.8.3
 - pkg:nuget/IronXL.Excel@2025.9.1
+- pkg:nuget/IronXL.Excel@2026.12.1
 - pkg:nuget/IronXL.Excel@2026.4.1
 - pkg:nuget/IronXL.Excel@2026.6.1
