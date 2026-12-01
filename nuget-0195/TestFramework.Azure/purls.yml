@@ -2,3 +2,5 @@
 - pkg:nuget/TestFramework.Azure@0.1.2
 - pkg:nuget/TestFramework.Azure@0.4.0
 - pkg:nuget/TestFramework.Azure@0.5.0
+- pkg:nuget/TestFramework.Azure@0.7.0
+- pkg:nuget/TestFramework.Azure@0.8.0
