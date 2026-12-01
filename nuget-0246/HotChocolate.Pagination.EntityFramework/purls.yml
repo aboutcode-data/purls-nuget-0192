@@ -86,6 +86,7 @@
 - pkg:nuget/HotChocolate.Pagination.EntityFramework@14.3.0
 - pkg:nuget/HotChocolate.Pagination.EntityFramework@14.3.0-p.1
 - pkg:nuget/HotChocolate.Pagination.EntityFramework@14.3.0-p.2
+- pkg:nuget/HotChocolate.Pagination.EntityFramework@14.3.7
 - pkg:nuget/HotChocolate.Pagination.EntityFramework@14.4.0-p.1
 - pkg:nuget/HotChocolate.Pagination.EntityFramework@14.4.0-p.10
 - pkg:nuget/HotChocolate.Pagination.EntityFramework@14.4.0-p.2
