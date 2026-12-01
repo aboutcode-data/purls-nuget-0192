@@ -99,6 +99,7 @@
 - pkg:nuget/MyJetWallet.Service.EmbeddedWallet.Client@2.2.77
 - pkg:nuget/MyJetWallet.Service.EmbeddedWallet.Client@2.2.9
 - pkg:nuget/MyJetWallet.Service.EmbeddedWallet.Client@2.21.0
+- pkg:nuget/MyJetWallet.Service.EmbeddedWallet.Client@2.23.2
 - pkg:nuget/MyJetWallet.Service.EmbeddedWallet.Client@2.3.0
 - pkg:nuget/MyJetWallet.Service.EmbeddedWallet.Client@2.3.10
 - pkg:nuget/MyJetWallet.Service.EmbeddedWallet.Client@2.3.11
