@@ -32,6 +32,11 @@
 - pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6380
 - pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6386
 - pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6388
+- pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6418
+- pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6419
+- pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6423
+- pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6431
+- pkg:nuget/Soenneker.GitHub.Repositories.Suite@11.0.6434
 - pkg:nuget/Soenneker.GitHub.Repositories.Suite@3.0.10
 - pkg:nuget/Soenneker.GitHub.Repositories.Suite@3.0.100
 - pkg:nuget/Soenneker.GitHub.Repositories.Suite@3.0.1000
