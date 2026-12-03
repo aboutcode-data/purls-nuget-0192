@@ -32,6 +32,8 @@
 - pkg:nuget/OBaseGraph@26.11.16
 - pkg:nuget/OBaseGraph@26.11.19
 - pkg:nuget/OBaseGraph@26.11.20
+- pkg:nuget/OBaseGraph@26.11.30
+- pkg:nuget/OBaseGraph@26.12.1
 - pkg:nuget/OBaseGraph@26.3.26
 - pkg:nuget/OBaseGraph@26.3.27
 - pkg:nuget/OBaseGraph@26.3.28
