@@ -110,3 +110,4 @@
 - pkg:nuget/Cratis.Arc.Core.CodeAnalysis@24.5.0
 - pkg:nuget/Cratis.Arc.Core.CodeAnalysis@24.7.0
 - pkg:nuget/Cratis.Arc.Core.CodeAnalysis@25.3.0
+- pkg:nuget/Cratis.Arc.Core.CodeAnalysis@25.8.4
