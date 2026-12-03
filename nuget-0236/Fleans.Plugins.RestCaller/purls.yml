@@ -1,2 +1,4 @@
+- pkg:nuget/Fleans.Plugins.RestCaller@0.14.0
 - pkg:nuget/Fleans.Plugins.RestCaller@0.2.0
 - pkg:nuget/Fleans.Plugins.RestCaller@0.4.0
+- pkg:nuget/Fleans.Plugins.RestCaller@0.6.0-preview.1
