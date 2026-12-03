@@ -1,2 +1,9 @@
+- pkg:nuget/Voxta.Shared.PythonUtils@1.12.0
+- pkg:nuget/Voxta.Shared.PythonUtils@1.13.0
+- pkg:nuget/Voxta.Shared.PythonUtils@1.13.0-alpha.14
+- pkg:nuget/Voxta.Shared.PythonUtils@1.13.0-alpha.3
+- pkg:nuget/Voxta.Shared.PythonUtils@1.13.0-alpha.4
+- pkg:nuget/Voxta.Shared.PythonUtils@1.13.0-alpha.8
+- pkg:nuget/Voxta.Shared.PythonUtils@1.13.0-beta.1
 - pkg:nuget/Voxta.Shared.PythonUtils@1.2.0
 - pkg:nuget/Voxta.Shared.PythonUtils@1.8.5
