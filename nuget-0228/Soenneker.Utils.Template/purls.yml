@@ -3,6 +3,9 @@
 - pkg:nuget/Soenneker.Utils.Template@11.0.462
 - pkg:nuget/Soenneker.Utils.Template@11.0.463
 - pkg:nuget/Soenneker.Utils.Template@11.0.467
+- pkg:nuget/Soenneker.Utils.Template@11.0.472
+- pkg:nuget/Soenneker.Utils.Template@11.0.480
+- pkg:nuget/Soenneker.Utils.Template@11.0.485
 - pkg:nuget/Soenneker.Utils.Template@3.0.1
 - pkg:nuget/Soenneker.Utils.Template@3.0.10
 - pkg:nuget/Soenneker.Utils.Template@3.0.100
