@@ -24,7 +24,9 @@
 - pkg:nuget/Sekiban.Dcb.Postgres@10.23.0
 - pkg:nuget/Sekiban.Dcb.Postgres@10.23.3
 - pkg:nuget/Sekiban.Dcb.Postgres@10.24.1
+- pkg:nuget/Sekiban.Dcb.Postgres@10.25.1
 - pkg:nuget/Sekiban.Dcb.Postgres@10.4.0
 - pkg:nuget/Sekiban.Dcb.Postgres@10.8.0
 - pkg:nuget/Sekiban.Dcb.Postgres@10.8.1
+- pkg:nuget/Sekiban.Dcb.Postgres@11.0.1-preview02
 - pkg:nuget/Sekiban.Dcb.Postgres@9.1.9
