@@ -293,4 +293,7 @@
 - pkg:nuget/HiP.Core@5.3.2
 - pkg:nuget/HiP.Core@5.3.3.1
 - pkg:nuget/HiP.Core@5.3.7.1
+- pkg:nuget/HiP.Core@6.0.0
+- pkg:nuget/HiP.Core@6.0.0.1
 - pkg:nuget/HiP.Core@6.0.0.2
+- pkg:nuget/HiP.Core@6.0.0.3
