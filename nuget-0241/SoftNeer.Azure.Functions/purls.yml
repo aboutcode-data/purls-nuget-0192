@@ -56,3 +56,5 @@
 - pkg:nuget/SoftNeer.Azure.Functions@0.8.5-alpha
 - pkg:nuget/SoftNeer.Azure.Functions@0.8.6-alpha
 - pkg:nuget/SoftNeer.Azure.Functions@0.9.0-beta
+- pkg:nuget/SoftNeer.Azure.Functions@0.9.1-beta
+- pkg:nuget/SoftNeer.Azure.Functions@0.9.2-beta
