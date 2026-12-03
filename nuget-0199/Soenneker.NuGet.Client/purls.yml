@@ -5,6 +5,10 @@
 - pkg:nuget/Soenneker.NuGet.Client@11.0.1831
 - pkg:nuget/Soenneker.NuGet.Client@11.0.1838
 - pkg:nuget/Soenneker.NuGet.Client@11.0.1841
+- pkg:nuget/Soenneker.NuGet.Client@11.0.1843
+- pkg:nuget/Soenneker.NuGet.Client@11.0.1845
+- pkg:nuget/Soenneker.NuGet.Client@11.0.1848
+- pkg:nuget/Soenneker.NuGet.Client@11.0.1852
 - pkg:nuget/Soenneker.NuGet.Client@2.1.1
 - pkg:nuget/Soenneker.NuGet.Client@2.1.10
 - pkg:nuget/Soenneker.NuGet.Client@2.1.100
