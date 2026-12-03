@@ -11,3 +11,5 @@
 - pkg:nuget/Fusi.Xml@4.0.2
 - pkg:nuget/Fusi.Xml@5.0.0
 - pkg:nuget/Fusi.Xml@6.0.0
+- pkg:nuget/Fusi.Xml@7.0.2
+- pkg:nuget/Fusi.Xml@8.0.0
