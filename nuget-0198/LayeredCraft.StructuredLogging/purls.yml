@@ -7,3 +7,4 @@
 - pkg:nuget/LayeredCraft.StructuredLogging@1.1.0.7
 - pkg:nuget/LayeredCraft.StructuredLogging@1.1.1.8
 - pkg:nuget/LayeredCraft.StructuredLogging@1.2.4-preview.14
+- pkg:nuget/LayeredCraft.StructuredLogging@1.2.6-preview.32
