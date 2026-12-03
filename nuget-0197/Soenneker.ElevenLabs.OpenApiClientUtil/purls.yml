@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@11.0.299
 - pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@11.0.300
 - pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@11.0.301
+- pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@11.0.305
+- pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@11.0.312
 - pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.ElevenLabs.OpenApiClientUtil@4.0.101
