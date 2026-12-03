@@ -8,3 +8,4 @@
 - pkg:nuget/VSSystem.Data@1.1.8
 - pkg:nuget/VSSystem.Data@1.1.9
 - pkg:nuget/VSSystem.Data@1.2.5
+- pkg:nuget/VSSystem.Data@2.1.2
