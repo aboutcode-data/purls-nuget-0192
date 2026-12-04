@@ -16,3 +16,4 @@
 - pkg:nuget/ShopifyNet@2.7.1
 - pkg:nuget/ShopifyNet@2.8.0
 - pkg:nuget/ShopifyNet@2.9.0
+- pkg:nuget/ShopifyNet@3.3.0
