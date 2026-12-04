@@ -12,6 +12,8 @@
 - pkg:nuget/Soenneker.Blazor.Utils.Environments@11.0.158
 - pkg:nuget/Soenneker.Blazor.Utils.Environments@11.0.163
 - pkg:nuget/Soenneker.Blazor.Utils.Environments@11.0.169
+- pkg:nuget/Soenneker.Blazor.Utils.Environments@11.0.171
+- pkg:nuget/Soenneker.Blazor.Utils.Environments@11.0.172
 - pkg:nuget/Soenneker.Blazor.Utils.Environments@3.0.1
 - pkg:nuget/Soenneker.Blazor.Utils.Environments@3.0.10
 - pkg:nuget/Soenneker.Blazor.Utils.Environments@3.0.11
