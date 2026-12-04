@@ -224,6 +224,7 @@
 - pkg:nuget/PanoramicData.Blazor@10.0.567
 - pkg:nuget/PanoramicData.Blazor@10.0.573
 - pkg:nuget/PanoramicData.Blazor@10.0.6
+- pkg:nuget/PanoramicData.Blazor@10.0.689
 - pkg:nuget/PanoramicData.Blazor@10.0.78
 - pkg:nuget/PanoramicData.Blazor@2.0.1
 - pkg:nuget/PanoramicData.Blazor@2.0.100
