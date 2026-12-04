@@ -14,6 +14,7 @@
 - pkg:nuget/Gurobi.Optimizer@12.0.1
 - pkg:nuget/Gurobi.Optimizer@12.0.2
 - pkg:nuget/Gurobi.Optimizer@12.0.3
+- pkg:nuget/Gurobi.Optimizer@14.0.0
 - pkg:nuget/Gurobi.Optimizer@9.5.1-dev0
 - pkg:nuget/Gurobi.Optimizer@9.5.1-dev1
 - pkg:nuget/Gurobi.Optimizer@9.5.1-dev2
