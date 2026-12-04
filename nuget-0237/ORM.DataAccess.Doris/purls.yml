@@ -2,3 +2,6 @@
 - pkg:nuget/ORM.DataAccess.Doris@26.4.31
 - pkg:nuget/ORM.DataAccess.Doris@26.4.32
 - pkg:nuget/ORM.DataAccess.Doris@26.4.33
+- pkg:nuget/ORM.DataAccess.Doris@27.0.5
+- pkg:nuget/ORM.DataAccess.Doris@27.0.6
+- pkg:nuget/ORM.DataAccess.Doris@27.0.7
