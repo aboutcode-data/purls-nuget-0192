@@ -1,0 +1,6 @@
+- pkg:nuget/KafkaGrpc@0.41.0
+- pkg:nuget/KafkaGrpc@0.46.0
+- pkg:nuget/KafkaGrpc@0.46.1
+- pkg:nuget/KafkaGrpc@0.47.0
+- pkg:nuget/KafkaGrpc@0.47.3
+- pkg:nuget/KafkaGrpc@0.48.0
