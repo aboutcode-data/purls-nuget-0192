@@ -7,6 +7,11 @@
 - pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.181
 - pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.188
 - pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.192
+- pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.198
+- pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.200
+- pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.201
+- pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.206
+- pkg:nuget/Soenneker.Mailgun.HttpClients@11.0.208
 - pkg:nuget/Soenneker.Mailgun.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Mailgun.HttpClients@4.0.114
 - pkg:nuget/Soenneker.Mailgun.HttpClients@4.0.119
