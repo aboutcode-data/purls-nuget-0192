@@ -99,7 +99,11 @@
 - pkg:nuget/Cratis.Chronicle.Testing@19.204.2
 - pkg:nuget/Cratis.Chronicle.Testing@19.207.0
 - pkg:nuget/Cratis.Chronicle.Testing@19.207.1
+- pkg:nuget/Cratis.Chronicle.Testing@19.208.2
+- pkg:nuget/Cratis.Chronicle.Testing@19.208.3
+- pkg:nuget/Cratis.Chronicle.Testing@19.209.0
 - pkg:nuget/Cratis.Chronicle.Testing@19.21.1
+- pkg:nuget/Cratis.Chronicle.Testing@19.210.0
 - pkg:nuget/Cratis.Chronicle.Testing@19.23.1
 - pkg:nuget/Cratis.Chronicle.Testing@19.24.1
 - pkg:nuget/Cratis.Chronicle.Testing@19.29.3
