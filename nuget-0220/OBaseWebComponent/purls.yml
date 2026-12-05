@@ -4,6 +4,9 @@
 - pkg:nuget/OBaseWebComponent@26.10.31
 - pkg:nuget/OBaseWebComponent@26.10.35
 - pkg:nuget/OBaseWebComponent@26.11.1
+- pkg:nuget/OBaseWebComponent@26.11.16
+- pkg:nuget/OBaseWebComponent@26.11.30
+- pkg:nuget/OBaseWebComponent@26.12.1
 - pkg:nuget/OBaseWebComponent@26.6.26
 - pkg:nuget/OBaseWebComponent@26.6.28
 - pkg:nuget/OBaseWebComponent@26.6.34
