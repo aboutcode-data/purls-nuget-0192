@@ -55,6 +55,7 @@
 - pkg:nuget/ghul.test@11.5.0
 - pkg:nuget/ghul.test@11.5.6
 - pkg:nuget/ghul.test@11.5.7
+- pkg:nuget/ghul.test@11.5.9
 - pkg:nuget/ghul.test@2.0.1
 - pkg:nuget/ghul.test@3.0.12
 - pkg:nuget/ghul.test@3.0.22
