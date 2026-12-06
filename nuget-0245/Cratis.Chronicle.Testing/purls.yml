@@ -104,6 +104,8 @@
 - pkg:nuget/Cratis.Chronicle.Testing@19.209.0
 - pkg:nuget/Cratis.Chronicle.Testing@19.21.1
 - pkg:nuget/Cratis.Chronicle.Testing@19.210.0
+- pkg:nuget/Cratis.Chronicle.Testing@19.212.3
+- pkg:nuget/Cratis.Chronicle.Testing@19.212.8
 - pkg:nuget/Cratis.Chronicle.Testing@19.23.1
 - pkg:nuget/Cratis.Chronicle.Testing@19.24.1
 - pkg:nuget/Cratis.Chronicle.Testing@19.29.3
