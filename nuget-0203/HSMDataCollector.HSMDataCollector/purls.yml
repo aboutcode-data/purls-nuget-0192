@@ -114,3 +114,4 @@
 - pkg:nuget/HSMDataCollector.HSMDataCollector@3.4.9
 - pkg:nuget/HSMDataCollector.HSMDataCollector@3.5.0
 - pkg:nuget/HSMDataCollector.HSMDataCollector@4.0.2
+- pkg:nuget/HSMDataCollector.HSMDataCollector@5.0.0-preview
