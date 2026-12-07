@@ -12,8 +12,10 @@
 - pkg:nuget/BccCode.Privacy.Wolverine@0.9.1
 - pkg:nuget/BccCode.Privacy.Wolverine@11.0.0
 - pkg:nuget/BccCode.Privacy.Wolverine@12.0.0
+- pkg:nuget/BccCode.Privacy.Wolverine@14.13.2
 - pkg:nuget/BccCode.Privacy.Wolverine@14.6.1
 - pkg:nuget/BccCode.Privacy.Wolverine@14.6.2
+- pkg:nuget/BccCode.Privacy.Wolverine@15.0.0
 - pkg:nuget/BccCode.Privacy.Wolverine@5.0.1
 - pkg:nuget/BccCode.Privacy.Wolverine@6.0.0
 - pkg:nuget/BccCode.Privacy.Wolverine@6.0.1
