@@ -4,6 +4,9 @@
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.66
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.67
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.87
+- pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.93
+- pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.96
+- pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.98
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@4.0.14
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@4.0.15
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@4.0.22
