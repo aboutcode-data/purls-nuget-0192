@@ -26,6 +26,12 @@
 - pkg:nuget/Credfeto.Build.Node.Server@0.0.14.303-main
 - pkg:nuget/Credfeto.Build.Node.Server@0.0.14.320-main
 - pkg:nuget/Credfeto.Build.Node.Server@0.0.14.321-main
+- pkg:nuget/Credfeto.Build.Node.Server@0.0.14.340-main
+- pkg:nuget/Credfeto.Build.Node.Server@0.0.14.342-main
+- pkg:nuget/Credfeto.Build.Node.Server@0.0.14.343-main
+- pkg:nuget/Credfeto.Build.Node.Server@0.0.14.344-main
+- pkg:nuget/Credfeto.Build.Node.Server@0.0.14.348-main
+- pkg:nuget/Credfeto.Build.Node.Server@0.0.14.349-main
 - pkg:nuget/Credfeto.Build.Node.Server@0.0.8.164-main
 - pkg:nuget/Credfeto.Build.Node.Server@0.0.8.165-main
 - pkg:nuget/Credfeto.Build.Node.Server@0.0.8.172-main
