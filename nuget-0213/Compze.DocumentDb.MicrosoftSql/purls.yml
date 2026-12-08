@@ -6,3 +6,4 @@
 - pkg:nuget/Compze.DocumentDb.MicrosoftSql@0.4.6-alpha
 - pkg:nuget/Compze.DocumentDb.MicrosoftSql@0.4.8-alpha
 - pkg:nuget/Compze.DocumentDb.MicrosoftSql@0.5.1-alpha
+- pkg:nuget/Compze.DocumentDb.MicrosoftSql@0.5.6-alpha
