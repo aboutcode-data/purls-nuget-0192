@@ -135,4 +135,5 @@
 - pkg:nuget/IceTea.Wpf.Core@1.2.7
 - pkg:nuget/IceTea.Wpf.Core@1.4.11
 - pkg:nuget/IceTea.Wpf.Core@1.4.15
+- pkg:nuget/IceTea.Wpf.Core@1.4.16
 - pkg:nuget/IceTea.Wpf.Core@1.4.7
