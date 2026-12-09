@@ -34,6 +34,7 @@
 - pkg:nuget/ZhileTime.Hope.BackgroundWorkers.Hangfire@11.4.0
 - pkg:nuget/ZhileTime.Hope.BackgroundWorkers.Hangfire@12.0.0
 - pkg:nuget/ZhileTime.Hope.BackgroundWorkers.Hangfire@12.1.0
+- pkg:nuget/ZhileTime.Hope.BackgroundWorkers.Hangfire@14.0.0
 - pkg:nuget/ZhileTime.Hope.BackgroundWorkers.Hangfire@2.1.0
 - pkg:nuget/ZhileTime.Hope.BackgroundWorkers.Hangfire@2.2.0
 - pkg:nuget/ZhileTime.Hope.BackgroundWorkers.Hangfire@2.2.1
