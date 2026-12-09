@@ -8,6 +8,8 @@
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.0.5
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.0.6
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.0
+- pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.100
+- pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.102
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.16
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.2
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.31
@@ -21,3 +23,7 @@
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.73
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.80
 - pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.81
+- pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.85
+- pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.89
+- pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.95
+- pkg:nuget/Eternet.Agents.Control.Cli.osx-arm64@5.2.98
