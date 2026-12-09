@@ -219,3 +219,4 @@
 - pkg:nuget/JetBrains.Rider.Native.Core.windows-x86.Release@263.0.20261104.131156-rc01
 - pkg:nuget/JetBrains.Rider.Native.Core.windows-x86.Release@263.0.20261117.75830
 - pkg:nuget/JetBrains.Rider.Native.Core.windows-x86.Release@263.0.20261122.192306
+- pkg:nuget/JetBrains.Rider.Native.Core.windows-x86.Release@263.0.20261202.123800
