@@ -1243,3 +1243,4 @@
 - pkg:nuget/FunFair.BuildVersion.Publishers@6.2.20.2585-github-actions
 - pkg:nuget/FunFair.BuildVersion.Publishers@6.2.20.2588-main
 - pkg:nuget/FunFair.BuildVersion.Publishers@6.2.20.2593-github-actions
+- pkg:nuget/FunFair.BuildVersion.Publishers@6.2.20.2607-main
