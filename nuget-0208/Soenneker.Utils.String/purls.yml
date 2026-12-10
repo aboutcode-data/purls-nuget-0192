@@ -175,6 +175,8 @@
 - pkg:nuget/Soenneker.Utils.String@11.0.3346
 - pkg:nuget/Soenneker.Utils.String@11.0.3348
 - pkg:nuget/Soenneker.Utils.String@11.0.3359
+- pkg:nuget/Soenneker.Utils.String@11.0.3365
+- pkg:nuget/Soenneker.Utils.String@11.0.3369
 - pkg:nuget/Soenneker.Utils.String@2.0.166
 - pkg:nuget/Soenneker.Utils.String@2.0.167
 - pkg:nuget/Soenneker.Utils.String@2.0.168
