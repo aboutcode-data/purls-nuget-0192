@@ -782,3 +782,4 @@
 - pkg:nuget/AWSSDK.Account@4.0.4.4
 - pkg:nuget/AWSSDK.Account@4.0.5.4
 - pkg:nuget/AWSSDK.Account@4.1.0
+- pkg:nuget/AWSSDK.Account@4.1.0.5

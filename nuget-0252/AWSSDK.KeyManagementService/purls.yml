@@ -1300,3 +1300,4 @@
 - pkg:nuget/AWSSDK.KeyManagementService@4.0.9.7
 - pkg:nuget/AWSSDK.KeyManagementService@4.0.9.8
 - pkg:nuget/AWSSDK.KeyManagementService@4.1.0
+- pkg:nuget/AWSSDK.KeyManagementService@4.1.1.4
