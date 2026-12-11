@@ -26,6 +26,7 @@
 - pkg:nuget/CMSImport.DataProviders.BlogML@13.2.0-beta0001
 - pkg:nuget/CMSImport.DataProviders.BlogML@17.2.0
 - pkg:nuget/CMSImport.DataProviders.BlogML@18.1.0
+- pkg:nuget/CMSImport.DataProviders.BlogML@19.0.0
 - pkg:nuget/CMSImport.DataProviders.BlogML@3.1.0
 - pkg:nuget/CMSImport.DataProviders.BlogML@3.2.0
 - pkg:nuget/CMSImport.DataProviders.BlogML@3.3.0
