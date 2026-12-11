@@ -16,6 +16,7 @@
 - pkg:nuget/IO.Astrodynamics@1.9.10
 - pkg:nuget/IO.Astrodynamics@1.9.2
 - pkg:nuget/IO.Astrodynamics@11.0.0
+- pkg:nuget/IO.Astrodynamics@11.4.0
 - pkg:nuget/IO.Astrodynamics@2.0.0
 - pkg:nuget/IO.Astrodynamics@2.0.0-alpha
 - pkg:nuget/IO.Astrodynamics@2.1.0
