@@ -26,3 +26,5 @@
 - pkg:nuget/xStatic.Client@16.0.0-alpha2
 - pkg:nuget/xStatic.Client@17.0.0-beta5
 - pkg:nuget/xStatic.Client@17.2.1
+- pkg:nuget/xStatic.Client@17.5.1
+- pkg:nuget/xStatic.Client@19.0.0
