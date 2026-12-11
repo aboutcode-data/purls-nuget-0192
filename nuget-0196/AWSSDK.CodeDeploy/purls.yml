@@ -1285,3 +1285,4 @@
 - pkg:nuget/AWSSDK.CodeDeploy@4.0.2.20
 - pkg:nuget/AWSSDK.CodeDeploy@4.0.2.21
 - pkg:nuget/AWSSDK.CodeDeploy@4.0.3.4
+- pkg:nuget/AWSSDK.CodeDeploy@4.1.0.6
