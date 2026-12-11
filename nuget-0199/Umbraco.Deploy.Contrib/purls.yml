@@ -75,6 +75,7 @@
 - pkg:nuget/Umbraco.Deploy.Contrib@16.0.0-rc4
 - pkg:nuget/Umbraco.Deploy.Contrib@16.0.0-rc5
 - pkg:nuget/Umbraco.Deploy.Contrib@16.0.1
+- pkg:nuget/Umbraco.Deploy.Contrib@19.0.0-rc2
 - pkg:nuget/Umbraco.Deploy.Contrib@9.0.0
 - pkg:nuget/Umbraco.Deploy.Contrib@9.0.0-beta001
 - pkg:nuget/Umbraco.Deploy.Contrib@9.0.0-beta002
