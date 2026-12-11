@@ -5,6 +5,8 @@
 - pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@11.0.4252
 - pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@11.0.4256
 - pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@11.0.4260
+- pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@11.0.4263
+- pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@11.0.4264
 - pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@2.1.1
 - pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@2.1.10
 - pkg:nuget/Soenneker.Blazor.Utils.InteropEventListener@2.1.100
