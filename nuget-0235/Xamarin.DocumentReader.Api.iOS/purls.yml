@@ -389,6 +389,8 @@
 - pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.11.1027-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.11.1043-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.11.988-nightly
+- pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.12.1050-nightly
+- pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.12.1051-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.2.462-nightly
 - pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.2.507-rc
 - pkg:nuget/Xamarin.DocumentReader.Api.iOS@9.2.517-rc
