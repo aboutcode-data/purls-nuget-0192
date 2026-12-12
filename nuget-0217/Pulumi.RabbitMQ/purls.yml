@@ -431,3 +431,4 @@
 - pkg:nuget/Pulumi.RabbitMQ@3.6.0-alpha.1794466757
 - pkg:nuget/Pulumi.RabbitMQ@3.6.0-alpha.1795503615
 - pkg:nuget/Pulumi.RabbitMQ@3.6.0-alpha.1795676432
+- pkg:nuget/Pulumi.RabbitMQ@3.6.0-alpha.1797003129
