@@ -17,6 +17,8 @@
 - pkg:nuget/BccCode.Privacy@14.6.1
 - pkg:nuget/BccCode.Privacy@14.6.2
 - pkg:nuget/BccCode.Privacy@15.0.0
+- pkg:nuget/BccCode.Privacy@15.3.2
+- pkg:nuget/BccCode.Privacy@15.4.0
 - pkg:nuget/BccCode.Privacy@5.0.1
 - pkg:nuget/BccCode.Privacy@6.0.0
 - pkg:nuget/BccCode.Privacy@6.0.1
