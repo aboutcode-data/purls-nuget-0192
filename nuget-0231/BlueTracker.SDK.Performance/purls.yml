@@ -37,6 +37,7 @@
 - pkg:nuget/BlueTracker.SDK.Performance@12.6.0
 - pkg:nuget/BlueTracker.SDK.Performance@12.7.0
 - pkg:nuget/BlueTracker.SDK.Performance@12.7.1
+- pkg:nuget/BlueTracker.SDK.Performance@12.9.3
 - pkg:nuget/BlueTracker.SDK.Performance@2.0.0
 - pkg:nuget/BlueTracker.SDK.Performance@2.1.0
 - pkg:nuget/BlueTracker.SDK.Performance@2.2.0
