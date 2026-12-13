@@ -84,3 +84,4 @@
 - pkg:nuget/Serilog.Sinks.OpenTelemetry@4.2.0-dev-02302
 - pkg:nuget/Serilog.Sinks.OpenTelemetry@4.2.0-dev-02303
 - pkg:nuget/Serilog.Sinks.OpenTelemetry@4.2.1-dev-02306
+- pkg:nuget/Serilog.Sinks.OpenTelemetry@4.3.2-dev-02524
