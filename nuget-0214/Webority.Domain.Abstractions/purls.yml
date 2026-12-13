@@ -9,3 +9,4 @@
 - pkg:nuget/Webority.Domain.Abstractions@0.4.3
 - pkg:nuget/Webority.Domain.Abstractions@0.73.1
 - pkg:nuget/Webority.Domain.Abstractions@0.8.0
+- pkg:nuget/Webority.Domain.Abstractions@0.81.2
