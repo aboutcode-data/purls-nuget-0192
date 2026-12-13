@@ -49,4 +49,6 @@
 - pkg:nuget/Webority.Security.EntityFrameworkCore@0.81.0
 - pkg:nuget/Webority.Security.EntityFrameworkCore@0.86.0
 - pkg:nuget/Webority.Security.EntityFrameworkCore@0.86.1
+- pkg:nuget/Webority.Security.EntityFrameworkCore@0.88.0
 - pkg:nuget/Webority.Security.EntityFrameworkCore@0.9.0
+- pkg:nuget/Webority.Security.EntityFrameworkCore@0.92.0
