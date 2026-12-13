@@ -1,1 +1,3 @@
 - pkg:nuget/gripe-msbuildlogstats@1.14.12
+- pkg:nuget/gripe-msbuildlogstats@2.0.138
+- pkg:nuget/gripe-msbuildlogstats@2.2.14
