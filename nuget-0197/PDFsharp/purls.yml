@@ -33,3 +33,4 @@
 - pkg:nuget/PDFsharp@6.2.1
 - pkg:nuget/PDFsharp@6.5.0
 - pkg:nuget/PDFsharp@7.0.0-preview-2
+- pkg:nuget/PDFsharp@7.0.0-preview-3
