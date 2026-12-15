@@ -1,3 +1,5 @@
+- pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.112
+- pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.115
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.53
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.57
 - pkg:nuget/Soenneker.JsonSchema.ToCSharp@11.0.62
