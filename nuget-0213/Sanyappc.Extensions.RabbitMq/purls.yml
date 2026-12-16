@@ -7,3 +7,4 @@
 - pkg:nuget/Sanyappc.Extensions.RabbitMq@0.0.1-alpha.7
 - pkg:nuget/Sanyappc.Extensions.RabbitMq@0.0.1-alpha.8
 - pkg:nuget/Sanyappc.Extensions.RabbitMq@0.1.4
+- pkg:nuget/Sanyappc.Extensions.RabbitMq@0.1.5
