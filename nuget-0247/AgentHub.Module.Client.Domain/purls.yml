@@ -1,6 +1,7 @@
 - pkg:nuget/AgentHub.Module.Client.Domain@0.0.1
 - pkg:nuget/AgentHub.Module.Client.Domain@0.0.10
 - pkg:nuget/AgentHub.Module.Client.Domain@0.0.102
+- pkg:nuget/AgentHub.Module.Client.Domain@0.0.103
 - pkg:nuget/AgentHub.Module.Client.Domain@0.0.11
 - pkg:nuget/AgentHub.Module.Client.Domain@0.0.12
 - pkg:nuget/AgentHub.Module.Client.Domain@0.0.13
