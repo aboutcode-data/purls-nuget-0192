@@ -18,3 +18,4 @@
 - pkg:nuget/FactoryGenerator.Attributes@2.2.2
 - pkg:nuget/FactoryGenerator.Attributes@2.2.3
 - pkg:nuget/FactoryGenerator.Attributes@2.2.4
+- pkg:nuget/FactoryGenerator.Attributes@3.0.0
