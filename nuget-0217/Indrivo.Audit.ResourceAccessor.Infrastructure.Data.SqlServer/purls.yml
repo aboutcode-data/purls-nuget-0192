@@ -15,3 +15,4 @@
 - pkg:nuget/Indrivo.Audit.ResourceAccessor.Infrastructure.Data.SqlServer@1.0.7
 - pkg:nuget/Indrivo.Audit.ResourceAccessor.Infrastructure.Data.SqlServer@1.0.8
 - pkg:nuget/Indrivo.Audit.ResourceAccessor.Infrastructure.Data.SqlServer@1.0.9
+- pkg:nuget/Indrivo.Audit.ResourceAccessor.Infrastructure.Data.SqlServer@1.2.0
