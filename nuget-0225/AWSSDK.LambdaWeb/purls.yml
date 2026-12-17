@@ -1,1 +1,2 @@
 - pkg:nuget/AWSSDK.LambdaWeb@4.0.102.4
+- pkg:nuget/AWSSDK.LambdaWeb@4.1.100
