@@ -110,6 +110,7 @@
 - pkg:nuget/DotNext.Unsafe@6.11.0
 - pkg:nuget/DotNext.Unsafe@6.12.0
 - pkg:nuget/DotNext.Unsafe@6.14.1
+- pkg:nuget/DotNext.Unsafe@6.17.2
 - pkg:nuget/DotNext.Unsafe@6.2.1
 - pkg:nuget/DotNext.Unsafe@6.6.1
 - pkg:nuget/DotNext.Unsafe@6.8.0
