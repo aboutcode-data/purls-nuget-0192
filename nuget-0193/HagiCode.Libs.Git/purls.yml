@@ -1,4 +1,5 @@
 - pkg:nuget/HagiCode.Libs.Git@0.11.1
+- pkg:nuget/HagiCode.Libs.Git@0.12.2-dev.228.1
 - pkg:nuget/HagiCode.Libs.Git@0.5.1-dev.142.1
 - pkg:nuget/HagiCode.Libs.Git@0.5.1-dev.159.1
 - pkg:nuget/HagiCode.Libs.Git@0.5.1-dev.162.1
