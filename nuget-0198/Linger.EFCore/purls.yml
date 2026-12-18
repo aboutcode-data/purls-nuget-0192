@@ -29,3 +29,4 @@
 - pkg:nuget/Linger.EFCore@1.2.0-preview
 - pkg:nuget/Linger.EFCore@1.4.4-preview
 - pkg:nuget/Linger.EFCore@1.5.2-preview
+- pkg:nuget/Linger.EFCore@2.1.0-preview.1
