@@ -62,3 +62,4 @@
 - pkg:nuget/Microsoft.Windows.WinmdGenerator@0.63.31-preview
 - pkg:nuget/Microsoft.Windows.WinmdGenerator@0.64.22-preview
 - pkg:nuget/Microsoft.Windows.WinmdGenerator@0.68.4-preview
+- pkg:nuget/Microsoft.Windows.WinmdGenerator@0.71.60-preview
