@@ -9,6 +9,7 @@
 - pkg:nuget/FsHotWatch.Cli@0.14.0-alpha.160
 - pkg:nuget/FsHotWatch.Cli@0.14.0-alpha.165
 - pkg:nuget/FsHotWatch.Cli@0.14.0-alpha.17
+- pkg:nuget/FsHotWatch.Cli@0.14.0-alpha.171
 - pkg:nuget/FsHotWatch.Cli@0.14.0-alpha.19
 - pkg:nuget/FsHotWatch.Cli@0.14.0-alpha.25
 - pkg:nuget/FsHotWatch.Cli@0.14.0-alpha.34
