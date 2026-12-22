@@ -71,6 +71,8 @@
 - pkg:nuget/Uno.Toolkit.WinUI@11.1.0-dev.14
 - pkg:nuget/Uno.Toolkit.WinUI@11.1.0-dev.22
 - pkg:nuget/Uno.Toolkit.WinUI@11.1.0-dev.37
+- pkg:nuget/Uno.Toolkit.WinUI@11.1.0-dev.38
+- pkg:nuget/Uno.Toolkit.WinUI@11.2.0-dev.3
 - pkg:nuget/Uno.Toolkit.WinUI@2.0.0
 - pkg:nuget/Uno.Toolkit.WinUI@2.1.0
 - pkg:nuget/Uno.Toolkit.WinUI@2.1.0-dev.10
