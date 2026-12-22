@@ -68,3 +68,4 @@
 - pkg:nuget/WireMock.Net.Aspire@2.21.0
 - pkg:nuget/WireMock.Net.Aspire@2.31.0
 - pkg:nuget/WireMock.Net.Aspire@2.37.0
+- pkg:nuget/WireMock.Net.Aspire@2.38.0

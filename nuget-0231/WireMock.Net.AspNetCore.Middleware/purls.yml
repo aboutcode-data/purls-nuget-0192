@@ -59,3 +59,4 @@
 - pkg:nuget/WireMock.Net.AspNetCore.Middleware@2.21.0
 - pkg:nuget/WireMock.Net.AspNetCore.Middleware@2.31.0
 - pkg:nuget/WireMock.Net.AspNetCore.Middleware@2.37.0
+- pkg:nuget/WireMock.Net.AspNetCore.Middleware@2.38.0
