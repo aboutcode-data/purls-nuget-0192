@@ -128,4 +128,6 @@
 - pkg:nuget/Cratis.Arc.ProxyGenerator.Build@25.65.0
 - pkg:nuget/Cratis.Arc.ProxyGenerator.Build@25.68.0
 - pkg:nuget/Cratis.Arc.ProxyGenerator.Build@25.73.3
+- pkg:nuget/Cratis.Arc.ProxyGenerator.Build@25.73.5
+- pkg:nuget/Cratis.Arc.ProxyGenerator.Build@25.75.1
 - pkg:nuget/Cratis.Arc.ProxyGenerator.Build@25.8.4

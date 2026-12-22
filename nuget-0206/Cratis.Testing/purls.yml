@@ -116,4 +116,6 @@
 - pkg:nuget/Cratis.Testing@25.48.0
 - pkg:nuget/Cratis.Testing@25.68.0
 - pkg:nuget/Cratis.Testing@25.73.3
+- pkg:nuget/Cratis.Testing@25.73.5
+- pkg:nuget/Cratis.Testing@25.75.1
 - pkg:nuget/Cratis.Testing@25.8.4
