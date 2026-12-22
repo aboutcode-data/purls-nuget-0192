@@ -23,6 +23,9 @@
 - pkg:nuget/Soenneker.Cloudflare.Pages@11.0.1101
 - pkg:nuget/Soenneker.Cloudflare.Pages@11.0.1109
 - pkg:nuget/Soenneker.Cloudflare.Pages@11.0.1117
+- pkg:nuget/Soenneker.Cloudflare.Pages@11.0.1129
+- pkg:nuget/Soenneker.Cloudflare.Pages@11.0.1132
+- pkg:nuget/Soenneker.Cloudflare.Pages@11.0.1133
 - pkg:nuget/Soenneker.Cloudflare.Pages@11.0.953
 - pkg:nuget/Soenneker.Cloudflare.Pages@11.0.968
 - pkg:nuget/Soenneker.Cloudflare.Pages@11.0.969
