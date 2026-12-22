@@ -12,6 +12,7 @@
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis@17.0.0-preview.1.261120-0454
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis@17.0.1-beta.1140
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis@17.0.1-beta.1222
+- pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis@17.0.1-beta.1224
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis@9.2.2-beta.229
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis@9.2.2-beta.230
 - pkg:nuget/CommunityToolkit.Aspire.Hosting.Azure.Dapr.Redis@9.2.2-beta.236
