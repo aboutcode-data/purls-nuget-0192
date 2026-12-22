@@ -236,5 +236,6 @@
 - pkg:nuget/Indice.EntityFrameworkCore@8.64.1
 - pkg:nuget/Indice.EntityFrameworkCore@8.68.0
 - pkg:nuget/Indice.EntityFrameworkCore@8.7.0
+- pkg:nuget/Indice.EntityFrameworkCore@8.70.0
 - pkg:nuget/Indice.EntityFrameworkCore@8.8.0
 - pkg:nuget/Indice.EntityFrameworkCore@8.9.0
