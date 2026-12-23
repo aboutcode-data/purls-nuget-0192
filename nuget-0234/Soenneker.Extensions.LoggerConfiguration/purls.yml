@@ -240,6 +240,7 @@
 - pkg:nuget/Soenneker.Extensions.LoggerConfiguration@11.0.1523
 - pkg:nuget/Soenneker.Extensions.LoggerConfiguration@11.0.1528
 - pkg:nuget/Soenneker.Extensions.LoggerConfiguration@11.0.1529
+- pkg:nuget/Soenneker.Extensions.LoggerConfiguration@11.0.1540
 - pkg:nuget/Soenneker.Extensions.LoggerConfiguration@2.0.1
 - pkg:nuget/Soenneker.Extensions.LoggerConfiguration@2.0.2
 - pkg:nuget/Soenneker.Extensions.LoggerConfiguration@2.0.225
