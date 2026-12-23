@@ -17,4 +17,5 @@
 - pkg:nuget/Eternet.Mediator.EndpointManifest.Generator@2.8.0
 - pkg:nuget/Eternet.Mediator.EndpointManifest.Generator@3.0.0
 - pkg:nuget/Eternet.Mediator.EndpointManifest.Generator@3.12.0
+- pkg:nuget/Eternet.Mediator.EndpointManifest.Generator@3.13.0
 - pkg:nuget/Eternet.Mediator.EndpointManifest.Generator@3.5.0
