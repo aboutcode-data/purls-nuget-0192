@@ -9,6 +9,8 @@
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@3.6.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@4.7.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@4.8.0
+- pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@5.14.2
+- pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@5.15.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@5.4.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@5.5.0
 - pkg:nuget/Cratis.Showrunner.BoxOffice.Product.Availability@5.9.1
