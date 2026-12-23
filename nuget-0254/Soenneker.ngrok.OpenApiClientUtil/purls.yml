@@ -11,6 +11,7 @@
 - pkg:nuget/Soenneker.ngrok.OpenApiClientUtil@11.0.247
 - pkg:nuget/Soenneker.ngrok.OpenApiClientUtil@11.0.265
 - pkg:nuget/Soenneker.ngrok.OpenApiClientUtil@11.0.272
+- pkg:nuget/Soenneker.ngrok.OpenApiClientUtil@11.0.273
 - pkg:nuget/Soenneker.ngrok.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.ngrok.OpenApiClientUtil@4.0.100
 - pkg:nuget/Soenneker.ngrok.OpenApiClientUtil@4.0.107
