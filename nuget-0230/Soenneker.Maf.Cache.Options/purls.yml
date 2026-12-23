@@ -6,6 +6,7 @@
 - pkg:nuget/Soenneker.Maf.Cache.Options@11.0.204
 - pkg:nuget/Soenneker.Maf.Cache.Options@11.0.210
 - pkg:nuget/Soenneker.Maf.Cache.Options@11.0.220
+- pkg:nuget/Soenneker.Maf.Cache.Options@11.0.224
 - pkg:nuget/Soenneker.Maf.Cache.Options@4.0.110
 - pkg:nuget/Soenneker.Maf.Cache.Options@4.0.112
 - pkg:nuget/Soenneker.Maf.Cache.Options@4.0.115
