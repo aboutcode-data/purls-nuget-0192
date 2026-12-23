@@ -479,3 +479,5 @@
 - pkg:nuget/ghul.compiler@97.4.1
 - pkg:nuget/ghul.compiler@97.6.1
 - pkg:nuget/ghul.compiler@97.7.0
+- pkg:nuget/ghul.compiler@97.8.2
+- pkg:nuget/ghul.compiler@97.9.0
