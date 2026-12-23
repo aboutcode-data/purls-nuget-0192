@@ -30,6 +30,8 @@
 - pkg:nuget/Soenneker.Blazor.Thumbmarkjs@11.0.556
 - pkg:nuget/Soenneker.Blazor.Thumbmarkjs@11.0.558
 - pkg:nuget/Soenneker.Blazor.Thumbmarkjs@11.0.562
+- pkg:nuget/Soenneker.Blazor.Thumbmarkjs@11.0.566
+- pkg:nuget/Soenneker.Blazor.Thumbmarkjs@11.0.568
 - pkg:nuget/Soenneker.Blazor.Thumbmarkjs@3.0.1
 - pkg:nuget/Soenneker.Blazor.Thumbmarkjs@3.0.10
 - pkg:nuget/Soenneker.Blazor.Thumbmarkjs@3.0.11
