@@ -17,6 +17,7 @@
 - pkg:nuget/Soenneker.NuGet.Client@11.0.1873
 - pkg:nuget/Soenneker.NuGet.Client@11.0.1878
 - pkg:nuget/Soenneker.NuGet.Client@11.0.1881
+- pkg:nuget/Soenneker.NuGet.Client@11.0.1886
 - pkg:nuget/Soenneker.NuGet.Client@2.1.1
 - pkg:nuget/Soenneker.NuGet.Client@2.1.10
 - pkg:nuget/Soenneker.NuGet.Client@2.1.100
