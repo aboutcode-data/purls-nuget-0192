@@ -10,6 +10,10 @@
 - pkg:nuget/Soenneker.Fastly.HttpClients@11.0.215
 - pkg:nuget/Soenneker.Fastly.HttpClients@11.0.217
 - pkg:nuget/Soenneker.Fastly.HttpClients@11.0.218
+- pkg:nuget/Soenneker.Fastly.HttpClients@11.0.229
+- pkg:nuget/Soenneker.Fastly.HttpClients@11.0.231
+- pkg:nuget/Soenneker.Fastly.HttpClients@11.0.234
+- pkg:nuget/Soenneker.Fastly.HttpClients@11.0.236
 - pkg:nuget/Soenneker.Fastly.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Fastly.HttpClients@4.0.106
 - pkg:nuget/Soenneker.Fastly.HttpClients@4.0.114
