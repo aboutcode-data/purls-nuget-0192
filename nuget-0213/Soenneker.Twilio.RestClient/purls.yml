@@ -16,6 +16,7 @@
 - pkg:nuget/Soenneker.Twilio.RestClient@11.0.2857
 - pkg:nuget/Soenneker.Twilio.RestClient@11.0.2862
 - pkg:nuget/Soenneker.Twilio.RestClient@11.0.2867
+- pkg:nuget/Soenneker.Twilio.RestClient@11.0.2869
 - pkg:nuget/Soenneker.Twilio.RestClient@2.1.1
 - pkg:nuget/Soenneker.Twilio.RestClient@2.1.10
 - pkg:nuget/Soenneker.Twilio.RestClient@2.1.100
