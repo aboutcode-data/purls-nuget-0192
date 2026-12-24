@@ -9,3 +9,4 @@
 - pkg:nuget/Meziantou.Framework.Win32.ProjectedFileSystem@2.0.5
 - pkg:nuget/Meziantou.Framework.Win32.ProjectedFileSystem@3.0.0
 - pkg:nuget/Meziantou.Framework.Win32.ProjectedFileSystem@3.0.8
+- pkg:nuget/Meziantou.Framework.Win32.ProjectedFileSystem@4.0.0
