@@ -43,6 +43,7 @@
 - pkg:nuget/Soenneker.Blazor.Stripe.Elements@11.0.1538
 - pkg:nuget/Soenneker.Blazor.Stripe.Elements@11.0.1546
 - pkg:nuget/Soenneker.Blazor.Stripe.Elements@11.0.1549
+- pkg:nuget/Soenneker.Blazor.Stripe.Elements@11.0.1551
 - pkg:nuget/Soenneker.Blazor.Stripe.Elements@3.0.1
 - pkg:nuget/Soenneker.Blazor.Stripe.Elements@3.0.10
 - pkg:nuget/Soenneker.Blazor.Stripe.Elements@3.0.100
