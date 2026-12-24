@@ -155,6 +155,8 @@
 - pkg:nuget/Sufficit.EFData@1.26.1221.1507
 - pkg:nuget/Sufficit.EFData@1.26.1222.143
 - pkg:nuget/Sufficit.EFData@1.26.1222.205
+- pkg:nuget/Sufficit.EFData@1.26.1224.1329
+- pkg:nuget/Sufficit.EFData@1.26.1224.1641
 - pkg:nuget/Sufficit.EFData@1.26.210.1949
 - pkg:nuget/Sufficit.EFData@1.26.212.415
 - pkg:nuget/Sufficit.EFData@1.26.306.1250
