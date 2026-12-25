@@ -35,6 +35,7 @@
 - pkg:nuget/Soenneker.Blazor.Drawflow@11.0.804
 - pkg:nuget/Soenneker.Blazor.Drawflow@11.0.808
 - pkg:nuget/Soenneker.Blazor.Drawflow@11.0.810
+- pkg:nuget/Soenneker.Blazor.Drawflow@11.0.816
 - pkg:nuget/Soenneker.Blazor.Drawflow@3.0.1
 - pkg:nuget/Soenneker.Blazor.Drawflow@3.0.10
 - pkg:nuget/Soenneker.Blazor.Drawflow@3.0.11
