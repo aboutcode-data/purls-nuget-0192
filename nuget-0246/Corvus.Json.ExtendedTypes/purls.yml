@@ -209,4 +209,5 @@
 - pkg:nuget/Corvus.Json.ExtendedTypes@5.7.3
 - pkg:nuget/Corvus.Json.ExtendedTypes@5.7.5
 - pkg:nuget/Corvus.Json.ExtendedTypes@5.7.7
+- pkg:nuget/Corvus.Json.ExtendedTypes@5.8.16
 - pkg:nuget/Corvus.Json.ExtendedTypes@5.8.5
