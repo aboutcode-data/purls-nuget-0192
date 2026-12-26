@@ -138,6 +138,7 @@
 - pkg:nuget/StockSharp.BusinessEntities@5.0.23
 - pkg:nuget/StockSharp.BusinessEntities@5.0.231
 - pkg:nuget/StockSharp.BusinessEntities@5.0.232
+- pkg:nuget/StockSharp.BusinessEntities@5.0.234
 - pkg:nuget/StockSharp.BusinessEntities@5.0.24
 - pkg:nuget/StockSharp.BusinessEntities@5.0.25
 - pkg:nuget/StockSharp.BusinessEntities@5.0.26
