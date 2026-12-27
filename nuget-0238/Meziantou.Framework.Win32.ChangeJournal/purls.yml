@@ -21,4 +21,5 @@
 - pkg:nuget/Meziantou.Framework.Win32.ChangeJournal@3.2.6
 - pkg:nuget/Meziantou.Framework.Win32.ChangeJournal@4.0.0
 - pkg:nuget/Meziantou.Framework.Win32.ChangeJournal@5.0.0
+- pkg:nuget/Meziantou.Framework.Win32.ChangeJournal@5.0.11
 - pkg:nuget/Meziantou.Framework.Win32.ChangeJournal@5.0.4
