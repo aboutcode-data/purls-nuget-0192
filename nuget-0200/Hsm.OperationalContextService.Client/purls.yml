@@ -1,1 +1,3 @@
 - pkg:nuget/Hsm.OperationalContextService.Client@1.0.0-alpha.14
+- pkg:nuget/Hsm.OperationalContextService.Client@1.0.0-alpha.19
+- pkg:nuget/Hsm.OperationalContextService.Client@2.0.0

@@ -9,3 +9,6 @@
 - pkg:nuget/Uniphar.Platform.Telemetry@2.0.38-pre1
 - pkg:nuget/Uniphar.Platform.Telemetry@2.0.39-pre1
 - pkg:nuget/Uniphar.Platform.Telemetry@2.0.43
+- pkg:nuget/Uniphar.Platform.Telemetry@2.0.46
+- pkg:nuget/Uniphar.Platform.Telemetry@2.0.50
+- pkg:nuget/Uniphar.Platform.Telemetry@2.0.55
