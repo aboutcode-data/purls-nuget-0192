@@ -1,3 +1,9 @@
 - pkg:nuget/DCoding.Data.DVault.SqlServer@0.13.0
 - pkg:nuget/DCoding.Data.DVault.SqlServer@0.15.0
+- pkg:nuget/DCoding.Data.DVault.SqlServer@0.24.0
 - pkg:nuget/DCoding.Data.DVault.SqlServer@0.8.0
+- pkg:nuget/DCoding.Data.DVault.SqlServer@10.100.0
+- pkg:nuget/DCoding.Data.DVault.SqlServer@10.33.0
+- pkg:nuget/DCoding.Data.DVault.SqlServer@10.38.0
+- pkg:nuget/DCoding.Data.DVault.SqlServer@8.33.0
+- pkg:nuget/DCoding.Data.DVault.SqlServer@8.38.0
