@@ -21,6 +21,7 @@
 - pkg:nuget/Soenneker.SendGrid.OpenApiClientUtil@11.0.283
 - pkg:nuget/Soenneker.SendGrid.OpenApiClientUtil@11.0.285
 - pkg:nuget/Soenneker.SendGrid.OpenApiClientUtil@11.0.287
+- pkg:nuget/Soenneker.SendGrid.OpenApiClientUtil@11.0.288
 - pkg:nuget/Soenneker.SendGrid.OpenApiClientUtil@4.0.1
 - pkg:nuget/Soenneker.SendGrid.OpenApiClientUtil@4.0.106
 - pkg:nuget/Soenneker.SendGrid.OpenApiClientUtil@4.0.110
