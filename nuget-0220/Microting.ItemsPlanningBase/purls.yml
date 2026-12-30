@@ -137,6 +137,7 @@
 - pkg:nuget/Microting.ItemsPlanningBase@10.0.19
 - pkg:nuget/Microting.ItemsPlanningBase@10.0.38
 - pkg:nuget/Microting.ItemsPlanningBase@10.0.42
+- pkg:nuget/Microting.ItemsPlanningBase@11.1.0
 - pkg:nuget/Microting.ItemsPlanningBase@2.0.0
 - pkg:nuget/Microting.ItemsPlanningBase@2.0.10
 - pkg:nuget/Microting.ItemsPlanningBase@2.0.11
