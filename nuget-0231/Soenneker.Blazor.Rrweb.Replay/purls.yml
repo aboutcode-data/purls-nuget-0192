@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.Blazor.Rrweb.Replay@11.0.199
 - pkg:nuget/Soenneker.Blazor.Rrweb.Replay@11.0.202
 - pkg:nuget/Soenneker.Blazor.Rrweb.Replay@11.0.204
+- pkg:nuget/Soenneker.Blazor.Rrweb.Replay@11.0.210
 - pkg:nuget/Soenneker.Blazor.Rrweb.Replay@11.0.30
 - pkg:nuget/Soenneker.Blazor.Rrweb.Replay@11.0.32
 - pkg:nuget/Soenneker.Blazor.Rrweb.Replay@11.0.38
