@@ -1,4 +1,5 @@
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@10.0.2
+- pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@10.11.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@8.0.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@8.0.1
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@8.0.10
@@ -13,6 +14,7 @@
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@8.0.8
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@8.0.9
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@8.1.2
+- pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@8.12.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@9.0.0
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@9.0.1
 - pkg:nuget/eQuantic.Core.Data.EntityFramework.MongoDb@9.1.2
