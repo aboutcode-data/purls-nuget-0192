@@ -20,6 +20,7 @@
 - pkg:nuget/Soenneker.Replicate.HttpClients@11.0.229
 - pkg:nuget/Soenneker.Replicate.HttpClients@11.0.231
 - pkg:nuget/Soenneker.Replicate.HttpClients@11.0.236
+- pkg:nuget/Soenneker.Replicate.HttpClients@11.0.239
 - pkg:nuget/Soenneker.Replicate.HttpClients@4.0.1
 - pkg:nuget/Soenneker.Replicate.HttpClients@4.0.101
 - pkg:nuget/Soenneker.Replicate.HttpClients@4.0.110
