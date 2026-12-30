@@ -32,3 +32,5 @@
 - pkg:nuget/SpCraft.Blazor.Common.Print@2.0.50
 - pkg:nuget/SpCraft.Blazor.Common.Print@2.0.53
 - pkg:nuget/SpCraft.Blazor.Common.Print@2.0.54
+- pkg:nuget/SpCraft.Blazor.Common.Print@2.0.55
+- pkg:nuget/SpCraft.Blazor.Common.Print@2.0.56
