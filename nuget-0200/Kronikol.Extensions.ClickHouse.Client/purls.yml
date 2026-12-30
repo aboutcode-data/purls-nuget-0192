@@ -54,4 +54,6 @@
 - pkg:nuget/Kronikol.Extensions.ClickHouse.Client@5.36.5
 - pkg:nuget/Kronikol.Extensions.ClickHouse.Client@5.4.2
 - pkg:nuget/Kronikol.Extensions.ClickHouse.Client@5.41.0
+- pkg:nuget/Kronikol.Extensions.ClickHouse.Client@5.43.0
+- pkg:nuget/Kronikol.Extensions.ClickHouse.Client@5.44.0
 - pkg:nuget/Kronikol.Extensions.ClickHouse.Client@5.6.0
