@@ -33,6 +33,8 @@
 - pkg:nuget/Soenneker.Blazor.Quill@11.0.330
 - pkg:nuget/Soenneker.Blazor.Quill@11.0.333
 - pkg:nuget/Soenneker.Blazor.Quill@11.0.342
+- pkg:nuget/Soenneker.Blazor.Quill@11.0.349
+- pkg:nuget/Soenneker.Blazor.Quill@11.0.350
 - pkg:nuget/Soenneker.Blazor.Quill@4.0.102
 - pkg:nuget/Soenneker.Blazor.Quill@4.0.116
 - pkg:nuget/Soenneker.Blazor.Quill@4.0.117
