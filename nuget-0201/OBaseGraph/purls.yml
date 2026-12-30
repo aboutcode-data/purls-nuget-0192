@@ -56,6 +56,9 @@
 - pkg:nuget/OBaseGraph@27.0.13
 - pkg:nuget/OBaseGraph@27.0.22
 - pkg:nuget/OBaseGraph@27.0.3
+- pkg:nuget/OBaseGraph@27.0.33
+- pkg:nuget/OBaseGraph@27.0.35
+- pkg:nuget/OBaseGraph@27.0.37
 - pkg:nuget/OBaseGraph@3.0.0
 - pkg:nuget/OBaseGraph@4.0.0
 - pkg:nuget/OBaseGraph@5.0.0
