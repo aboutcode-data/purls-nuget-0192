@@ -80,4 +80,5 @@
 - pkg:nuget/Senparc.Ncf.DatabasePlant@0.8.0-beta6
 - pkg:nuget/Senparc.Ncf.DatabasePlant@0.9.3-beta6
 - pkg:nuget/Senparc.Ncf.DatabasePlant@0.9.8-beta6
+- pkg:nuget/Senparc.Ncf.DatabasePlant@1.0.2-preview.3
 - pkg:nuget/Senparc.Ncf.DatabasePlant@10.8.4250-official
