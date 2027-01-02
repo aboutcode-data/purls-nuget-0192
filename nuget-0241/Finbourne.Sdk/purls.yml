@@ -28,6 +28,8 @@
 - pkg:nuget/Finbourne.Sdk@0.1.238
 - pkg:nuget/Finbourne.Sdk@0.1.240
 - pkg:nuget/Finbourne.Sdk@0.1.242
+- pkg:nuget/Finbourne.Sdk@0.1.251
+- pkg:nuget/Finbourne.Sdk@0.1.252
 - pkg:nuget/Finbourne.Sdk@0.1.32
 - pkg:nuget/Finbourne.Sdk@0.1.44
 - pkg:nuget/Finbourne.Sdk@0.1.51
